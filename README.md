@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**HlologeloKekana/HlologeloKekana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Hlologelo !👋
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## About Me
+
+I'm a data analytics advocate with a passion for extracting insights from data to drive meaningful results
+
+  
+
+## Projects
+
+### Google Sheets Projects
+
+* **[Integrated Project: Access to Drinking Water]**: Investigated access to safe and affordable drinking water through project aligning with UN Sustainable Developmental Goal 6.
+
+### SQL Projects
+
+* **[Integrated Project: Maji Ndogo]**: Completed a 5-week SQL module that focused on MySQL covering core principals and practical applications using data that is related to UN Sustainable Developmental Goal 6.
+
+ 
+### Jupyter Notebook Projects
+
+* **[The movie database]**: Used Jupyter notebook to interact with The Movie database and SQL databases and running basic commands in a notebook.
+
+  
+
+## Skills
+
+* Data Analysis
+
+* Database Management
+
+* Programming
+
+
+## Get in Touch with me
+
+* LinkedIn: www.linkedin.com/in/hlologelokekana
+
+* Email: hlologelokekana7@gmail.com

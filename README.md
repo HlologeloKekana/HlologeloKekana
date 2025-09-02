@@ -24,6 +24,10 @@ I'm a data analytics advocate with a passion for extracting insights from data t
 
 * **[The movie database]**: Used Jupyter notebook to interact with The Movie database and SQL databases and running basic commands in a notebook.
 
+### PowerBi Projects
+
+* **[Intergrated project: Maji Ndogo]**: Creating public dashboards that visualizes data on gender inequality, infrastructure, and water availability in the fictional nation of Maji Ndogo.
+
   
 
 ## Skills
